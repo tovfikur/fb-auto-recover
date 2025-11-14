@@ -1,0 +1,7 @@
+selenium
+webdriver-manager
+pyperclip
+pygetwindow
+Pillow
+psutil
+requests
